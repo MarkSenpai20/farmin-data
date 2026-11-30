@@ -18,7 +18,7 @@
     ],
     "aic": 648.88
   },
-  "generated_at": "2026-11-29T01:53:04Z",
+  "generated_at": "2026-11-30T02:26:42Z",
   "forecast": [
     {
       "month": "2026-11-01",
@@ -48,7 +48,7 @@
   "market_price": {
     "basis": "retail",
     "region": "Region I (Ilocos Region)",
-    "observed_on": "2026-11-28",
+    "observed_on": "2026-11-29",
     "source": "DA Bantay Presyo",
     "markets_total": 16,
     "grades_reporting": 7,
