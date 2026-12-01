@@ -11,44 +11,44 @@
       2
     ],
     "seasonal_order": [
-      1,
+      2,
       0,
-      1,
+      2,
       12
     ],
-    "aic": 648.88
+    "aic": 655.59
   },
-  "generated_at": "2026-11-30T02:26:42Z",
+  "generated_at": "2026-12-01T09:43:39Z",
   "forecast": [
     {
       "month": "2026-11-01",
-      "predicted_price": 24.03
+      "predicted_price": 23.93
     },
     {
       "month": "2026-12-01",
-      "predicted_price": 24.36
+      "predicted_price": 24.26
     },
     {
       "month": "2027-01-01",
-      "predicted_price": 25.1
+      "predicted_price": 24.62
     },
     {
       "month": "2027-02-01",
-      "predicted_price": 24.9
+      "predicted_price": 24.57
     },
     {
       "month": "2027-03-01",
-      "predicted_price": 24.33
+      "predicted_price": 24.35
     },
     {
       "month": "2027-04-01",
-      "predicted_price": 23.55
+      "predicted_price": 23.98
     }
   ],
   "market_price": {
     "basis": "retail",
     "region": "Region I (Ilocos Region)",
-    "observed_on": "2026-11-29",
+    "observed_on": "2026-12-01",
     "source": "DA Bantay Presyo",
     "markets_total": 16,
     "grades_reporting": 7,
@@ -567,22 +567,22 @@
         "specification": "1-19% BRAN STREAK",
         "headline_scope": "Ilocos Norte",
         "headline": {
-          "average": 50.0,
+          "average": 49.5,
           "min": 45.0,
-          "max": 55.0,
+          "max": 54.0,
           "markets_reporting": 2
         },
         "region_summary": {
-          "average": 48.45,
+          "average": 48.36,
           "min": 41.0,
           "max": 55.0,
           "markets_reporting": 11
         },
         "by_province": {
           "Ilocos Norte": {
-            "average": 50.0,
+            "average": 49.5,
             "min": 45.0,
-            "max": 55.0,
+            "max": 54.0,
             "markets_reporting": 2
           },
           "Ilocos Sur": {
@@ -613,7 +613,7 @@
           {
             "market": "LAOAG CITY COMMERCIAL COMPLEX",
             "province": "Ilocos Norte",
-            "price": 55.0
+            "price": 54.0
           },
           {
             "market": "CANDON CITY FARMERS PUBLIC MARKET",
