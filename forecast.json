@@ -18,7 +18,7 @@
     ],
     "aic": 651.25
   },
-  "generated_at": "2026-12-14T09:21:17Z",
+  "generated_at": "2026-12-15T15:16:22Z",
   "forecast": [
     {
       "month": "2026-12-01",
@@ -48,7 +48,7 @@
   "market_price": {
     "basis": "retail",
     "region": "Region I (Ilocos Region)",
-    "observed_on": "2026-12-14",
+    "observed_on": "2026-12-15",
     "source": "DA Bantay Presyo",
     "markets_total": 16,
     "grades_reporting": 7,
@@ -62,7 +62,7 @@
       "markets_reporting": 1
     },
     "region_summary": {
-      "average": 43.44,
+      "average": 43.22,
       "min": 35.0,
       "max": 50.0,
       "markets_reporting": 9
@@ -81,9 +81,9 @@
         "markets_reporting": 2
       },
       "La Union": {
-        "average": 45.0,
+        "average": 44.0,
         "min": 44.0,
-        "max": 46.0,
+        "max": 44.0,
         "markets_reporting": 2
       },
       "Pangasinan": {
@@ -112,7 +112,7 @@
       {
         "market": "AGOO, LA UNION PUBLIC MARKET",
         "province": "La Union",
-        "price": 46.0
+        "price": 44.0
       },
       {
         "market": "BALAOAN PUBLIC MARKET",
@@ -416,7 +416,7 @@
           "markets_reporting": 1
         },
         "region_summary": {
-          "average": 43.44,
+          "average": 43.22,
           "min": 35.0,
           "max": 50.0,
           "markets_reporting": 9
@@ -435,9 +435,9 @@
             "markets_reporting": 2
           },
           "La Union": {
-            "average": 45.0,
+            "average": 44.0,
             "min": 44.0,
-            "max": 46.0,
+            "max": 44.0,
             "markets_reporting": 2
           },
           "Pangasinan": {
@@ -466,7 +466,7 @@
           {
             "market": "AGOO, LA UNION PUBLIC MARKET",
             "province": "La Union",
-            "price": 46.0
+            "price": 44.0
           },
           {
             "market": "BALAOAN PUBLIC MARKET",
@@ -584,7 +584,7 @@
           "markets_reporting": 2
         },
         "region_summary": {
-          "average": 48.36,
+          "average": 48.82,
           "min": 41.0,
           "max": 60.0,
           "markets_reporting": 11
@@ -603,7 +603,7 @@
             "markets_reporting": 2
           },
           "La Union": {
-            "average": 52.67,
+            "average": 54.33,
             "min": 48.0,
             "max": 60.0,
             "markets_reporting": 3
@@ -649,7 +649,7 @@
           {
             "market": "SAN FERNANDO CITY WET MARKET",
             "province": "La Union",
-            "price": 50.0
+            "price": 55.0
           },
           {
             "market": "ALAMINOS NEPO ALLEY MARKET(ALAMINOS CITY)",
