@@ -18,7 +18,7 @@
     ],
     "aic": 651.25
   },
-  "generated_at": "2026-12-17T01:42:47Z",
+  "generated_at": "2026-12-18T00:12:37Z",
   "forecast": [
     {
       "month": "2026-12-01",
@@ -48,7 +48,7 @@
   "market_price": {
     "basis": "retail",
     "region": "Region I (Ilocos Region)",
-    "observed_on": "2026-12-16",
+    "observed_on": "2026-12-17",
     "source": "DA Bantay Presyo",
     "markets_total": 16,
     "grades_reporting": 7,
@@ -314,7 +314,7 @@
           "markets_reporting": 1
         },
         "region_summary": {
-          "average": 53.09,
+          "average": 53.0,
           "min": 45.0,
           "max": 60.0,
           "markets_reporting": 11
@@ -339,8 +339,8 @@
             "markets_reporting": 3
           },
           "Pangasinan": {
-            "average": 51.25,
-            "min": 48.0,
+            "average": 51.0,
+            "min": 47.0,
             "max": 55.0,
             "markets_reporting": 4
           }
@@ -399,7 +399,7 @@
           {
             "market": "URDANETA CITY PUBLIC MARKET",
             "province": "Pangasinan",
-            "price": 48.0
+            "price": 47.0
           }
         ]
       },
@@ -578,22 +578,22 @@
         "specification": "1-19% BRAN STREAK",
         "headline_scope": "Ilocos Norte",
         "headline": {
-          "average": 45.5,
+          "average": 48.5,
           "min": 42.0,
-          "max": 49.0,
+          "max": 55.0,
           "markets_reporting": 2
         },
         "region_summary": {
-          "average": 48.36,
+          "average": 49.0,
           "min": 41.0,
           "max": 60.0,
           "markets_reporting": 11
         },
         "by_province": {
           "Ilocos Norte": {
-            "average": 45.5,
+            "average": 48.5,
             "min": 42.0,
-            "max": 49.0,
+            "max": 55.0,
             "markets_reporting": 2
           },
           "Ilocos Sur": {
@@ -609,7 +609,7 @@
             "markets_reporting": 3
           },
           "Pangasinan": {
-            "average": 45.0,
+            "average": 45.25,
             "min": 41.0,
             "max": 50.0,
             "markets_reporting": 4
@@ -624,7 +624,7 @@
           {
             "market": "LAOAG CITY COMMERCIAL COMPLEX",
             "province": "Ilocos Norte",
-            "price": 49.0
+            "price": 55.0
           },
           {
             "market": "CANDON CITY FARMERS PUBLIC MARKET",
@@ -669,7 +669,7 @@
           {
             "market": "URDANETA CITY PUBLIC MARKET",
             "province": "Pangasinan",
-            "price": 45.0
+            "price": 46.0
           }
         ]
       }
