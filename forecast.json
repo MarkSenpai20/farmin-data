@@ -18,7 +18,7 @@
     ],
     "aic": 651.25
   },
-  "generated_at": "2026-12-21T00:12:00Z",
+  "generated_at": "2026-12-22T02:33:24Z",
   "forecast": [
     {
       "month": "2026-12-01",
@@ -48,7 +48,7 @@
   "market_price": {
     "basis": "retail",
     "region": "Region I (Ilocos Region)",
-    "observed_on": "2026-12-20",
+    "observed_on": "2026-12-21",
     "source": "DA Bantay Presyo",
     "markets_total": 16,
     "grades_reporting": 7,
@@ -148,14 +148,14 @@
         "specification": "5% BROKEN",
         "headline_scope": "Region I (Ilocos Region)",
         "headline": {
-          "average": 56.6,
-          "min": 53.0,
+          "average": 56.4,
+          "min": 52.0,
           "max": 60.0,
           "markets_reporting": 5
         },
         "region_summary": {
-          "average": 56.6,
-          "min": 53.0,
+          "average": 56.4,
+          "min": 52.0,
           "max": 60.0,
           "markets_reporting": 5
         },
@@ -167,8 +167,8 @@
             "markets_reporting": 1
           },
           "Pangasinan": {
-            "average": 55.75,
-            "min": 53.0,
+            "average": 55.5,
+            "min": 52.0,
             "max": 60.0,
             "markets_reporting": 4
           }
@@ -187,7 +187,7 @@
           {
             "market": "MALIMGAS PUBLIC MARKET (DAGUPAN CITY)",
             "province": "Pangasinan",
-            "price": 53.0
+            "price": 52.0
           },
           {
             "market": "SAN CARLOS NEW PUBLIC MARKET",
@@ -659,7 +659,7 @@
           {
             "market": "MALIMGAS PUBLIC MARKET (DAGUPAN CITY)",
             "province": "Pangasinan",
-            "price": 44.0
+            "price": 45.0
           },
           {
             "market": "SAN CARLOS NEW PUBLIC MARKET",
@@ -669,7 +669,7 @@
           {
             "market": "URDANETA CITY PUBLIC MARKET",
             "province": "Pangasinan",
-            "price": 46.0
+            "price": 45.0
           }
         ]
       }
