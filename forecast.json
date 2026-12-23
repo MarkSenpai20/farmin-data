@@ -18,7 +18,7 @@
     ],
     "aic": 651.25
   },
-  "generated_at": "2026-12-22T02:33:24Z",
+  "generated_at": "2026-12-23T01:02:18Z",
   "forecast": [
     {
       "month": "2026-12-01",
@@ -48,7 +48,7 @@
   "market_price": {
     "basis": "retail",
     "region": "Region I (Ilocos Region)",
-    "observed_on": "2026-12-21",
+    "observed_on": "2026-12-22",
     "source": "DA Bantay Presyo",
     "markets_total": 16,
     "grades_reporting": 7,
@@ -62,7 +62,7 @@
       "markets_reporting": 1
     },
     "region_summary": {
-      "average": 43.44,
+      "average": 43.33,
       "min": 35.0,
       "max": 50.0,
       "markets_reporting": 9
@@ -87,7 +87,7 @@
         "markets_reporting": 2
       },
       "Pangasinan": {
-        "average": 42.75,
+        "average": 42.5,
         "min": 40.0,
         "max": 46.0,
         "markets_reporting": 4
@@ -137,7 +137,7 @@
       {
         "market": "URDANETA CITY PUBLIC MARKET",
         "province": "Pangasinan",
-        "price": 43.0
+        "price": 42.0
       }
     ],
     "grades": [
@@ -416,7 +416,7 @@
           "markets_reporting": 1
         },
         "region_summary": {
-          "average": 43.44,
+          "average": 43.33,
           "min": 35.0,
           "max": 50.0,
           "markets_reporting": 9
@@ -441,7 +441,7 @@
             "markets_reporting": 2
           },
           "Pangasinan": {
-            "average": 42.75,
+            "average": 42.5,
             "min": 40.0,
             "max": 46.0,
             "markets_reporting": 4
@@ -491,7 +491,7 @@
           {
             "market": "URDANETA CITY PUBLIC MARKET",
             "province": "Pangasinan",
-            "price": 43.0
+            "price": 42.0
           }
         ]
       },
@@ -578,32 +578,32 @@
         "specification": "1-19% BRAN STREAK",
         "headline_scope": "Ilocos Norte",
         "headline": {
-          "average": 48.5,
+          "average": 48.0,
           "min": 42.0,
-          "max": 55.0,
+          "max": 54.0,
           "markets_reporting": 2
         },
         "region_summary": {
-          "average": 49.0,
+          "average": 48.64,
           "min": 41.0,
           "max": 60.0,
           "markets_reporting": 11
         },
         "by_province": {
           "Ilocos Norte": {
-            "average": 48.5,
+            "average": 48.0,
             "min": 42.0,
-            "max": 55.0,
+            "max": 54.0,
             "markets_reporting": 2
           },
           "Ilocos Sur": {
-            "average": 49.0,
-            "min": 48.0,
+            "average": 50.0,
+            "min": 50.0,
             "max": 50.0,
             "markets_reporting": 2
           },
           "La Union": {
-            "average": 54.33,
+            "average": 52.67,
             "min": 48.0,
             "max": 60.0,
             "markets_reporting": 3
@@ -624,12 +624,12 @@
           {
             "market": "LAOAG CITY COMMERCIAL COMPLEX",
             "province": "Ilocos Norte",
-            "price": 55.0
+            "price": 54.0
           },
           {
             "market": "CANDON CITY FARMERS PUBLIC MARKET",
             "province": "Ilocos Sur",
-            "price": 48.0
+            "price": 50.0
           },
           {
             "market": "VIGAN CITY PUBLIC MARKET",
@@ -649,7 +649,7 @@
           {
             "market": "SAN FERNANDO CITY WET MARKET",
             "province": "La Union",
-            "price": 55.0
+            "price": 50.0
           },
           {
             "market": "ALAMINOS NEPO ALLEY MARKET(ALAMINOS CITY)",
